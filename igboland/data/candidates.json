@@ -1,6 +1,6 @@
 {
-  "last_scan": "2026-12-04T14:55:02.046796+00:00",
-  "candidate_count": 138,
+  "last_scan": "2026-12-05T15:41:06.200307+00:00",
+  "candidate_count": 139,
   "candidates": [
     {
       "title": "Why we profess Islam despite discrimination in S’East – Igbo Muslims - muslimvoice.com.ng",
@@ -1104,6 +1104,14 @@
       "published": "Mon, 03 Nov 2025 08:00:00 GMT",
       "source": "The Guardian Nigeria News",
       "matched_query": "\"converted to Islam\" Abia Nigeria",
+      "status": "awaiting-human-verification"
+    },
+    {
+      "title": "Photos: Mercy Aigbe performs hajj after converting to Islam - Vanguard News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUVZtN19XOUZFNm5IZVhrSnZRT0JWb0RobkpoYTc2T2RvME83TFl6dTBiMGwtX2wySW53ZTY2VDBBSEFpejdENktzU2VJc0RTZVotdUdXYjNZSHgtc1hmckpIX1JyOHg0SGpsNFBRQVJHSnkzNUU0a3hBejFnU21tYl9odVFKT1p1cGpmSDE5Qlljbmp5aG5BUElIMNIBoAFBVV95cUxQX2hGRDhYZ1BaMTc0M3lSeFYzVXJKeUVNS3k2cFZXZnptMFFKQWdUYkNZQlVoSXJ6OFg0SUZXZk9pLUlZV0FQRm1qM3ppNWRKZ2F2Y0x0R3FuQTR5Yll4WHlwUy1uVVlfdjhybjZZajg1SWtIc0ExMlV1dGRYLWF6bFZEdzdFZDlkU1JxZ0Q2SG1STDdtSGFvTzc4bW1LZkZs?oc=5",
+      "published": "Sun, 25 Jun 2023 07:00:00 GMT",
+      "source": "Vanguard News",
+      "matched_query": "\"converted to Islam\" Anambra Nigeria",
       "status": "awaiting-human-verification"
     }
   ]
